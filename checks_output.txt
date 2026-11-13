@@ -1,0 +1,66 @@
+1. Counts against the totals the paper states
+   Data 2: 50 sheets (paper: 'Fifty delta values' in 40 samples); observed cells 2000 = 50 x 40
+   Data 3: 11341 observed (column C) cells in 89 sheets (paper: '11,280 chemical shifts that were measured', 94 x 120)
+   Data 4: 21071 predicted (column B) and 20965 observed (column C) cells in 89 sheets (paper: 28,983 signals)
+
+2. Printed precision (cells with 10 or more decimals are 15-significant-digit numbers)
+   Data 2 column B: 2000 of 2000 cells have 10+ decimals; 1960 of them are reproduced by replay.py
+   Data 2 column C: 2000 of 2000 cells have 10+ decimals; 1920 of them are reproduced by replay.py
+   Data 3 column B: 11333 of 11341 cells have 10+ decimals; 2400 of them are reproduced by replay.py
+   Data 3 column C: 2638 of 11341 cells have 10+ decimals; 2400 of them are reproduced by replay.py
+   Data 4 column B: 2350 of 21071 cells have 10+ decimals; 2350 of them are reproduced by replay.py
+   Data 4 column C: 20965 of 20965 cells have 10+ decimals; 1508 of them are reproduced by replay.py
+   Data 4, sheet L-alanine H6 (d): column B has 4 decimals in rows 2-1012 and 15 digits from row 1013; column C has 15 digits throughout
+
+3. Different spin systems whose 'observed' columns start at the same stream offset
+   5 pairs of different metabolites with |r| = 1.000000 (same draws, different affine map):
+   MOESM4 offset 160: L-alanine H6 (d) vs L-serine H3 (dd): r = +1.000000 over 40 samples
+   MOESM5 offset 0: L-aspartate H6 (dd) vs propylene glycol H5 (d): r = +1.000000 over 120 samples
+   MOESM5 offset 240: betaine H3 (s) vs 3-hydroxybutyrate H3 (d): r = -1.000000 over 120 samples
+   MOESM5 offset 1200: erythritol part of H5 (m) vs N,N-dimethylglycine H4 (s): r = +1.000000 over 120 samples
+   MOESM5 offset 1920: D-glucose H11 (dd) vs sarcosine H6 (s): r = +1.000000 over 120 samples
+   5 pairs with |r| between 0.91 and 1 (the second spin system of a metabolite adds one more draw):
+   MOESM4 offset 2880: L-glutamine H7a (m) vs L-glutamine H7b (m): r = +0.996115 over 40 samples
+   MOESM4 offset 3280: L-glutamate H6b (m) vs L-glutamate H6a (m): r = +0.998973 over 40 samples
+   MOESM5 offset 1920: D-glucose H11 (dd) vs sarcosine H4 (s): r = +0.912814 over 120 samples
+   MOESM5 offset 1920: sarcosine H6 (s) vs sarcosine H4 (s): r = +0.912814 over 120 samples
+   MOESM5 offset 2280: L-glutamine H7a (m) vs L-glutamine H7b (m): r = +0.999019 over 120 samples
+
+4. Do the observed shifts of different spin systems move together across samples?
+   null: median |r| of two independent uniform samples of 40 = 0.11
+   null: median |r| of two independent uniform samples of 120 = 0.06
+   Data 2 observed columns that replay.py reproduces (49 sheets, 1175 pairs): median |r| = 0.11
+   Data 3 observed columns that replay.py does not reproduce (68 sheets, 2275 pairs): median |r| = 0.24
+   Data 3 observed columns that replay.py reproduces (20 sheets, 186 pairs): median |r| = 0.07
+
+5. Shape of (prediction - observation): largest deviation from the mean in units of the sd
+   (a uniform error is bounded: about 1.7-1.9 in samples of this size; a Gaussian or heavy-tailed one reaches 2.5 and more)
+   column C: 48 sheets, max |e-mean|/sd: median 1.77, largest 2.28
+   column D: 47 sheets, max |e-mean|/sd: median 1.81, largest 2.29
+   column E: 45 sheets, max |e-mean|/sd: median 1.78, largest 2.28
+   Data 3, real urine sheets with 4-decimal observed values: 48 sheets, median 3.20, smallest 1.79, largest 5.94
+   Data 3, sheets that replay.py reproduces: 20 sheets, median 1.85, largest 1.94
+
+6. The Methods state an error maximum of ±0.0002 ppm for the navigator-based predictions, except histidine and
+   3-methylhistidine ±0.0007 ppm, citing panels c, f, l, o, r of Suppl. Fig. 2 (so it may not cover every sheet)
+   column D minus column B: max |difference| exceeds 0.0002 in 8 of 50 sheets: L-histidine H5 (s) 0.00079; L-glutamine H7b (m) 0.00038; 3-methylhistidineH5 (s) 0.00030; trans-aconitate H5 (s) 0.00030; cystine H4,7 (dd) 0.00030; tartrate H4,6 (s) 0.00029; L-serine H3 (dd) 0.00028; taurine H6 (t) 0.00024
+
+7. Identical prediction columns in Data 2 (two different prediction routes, same 15-digit numbers)
+   2 sheets: L-alanine H6 (d) (C=D); L-threonine H4 (m) (D=E)
+
+8. The paper: 'All linear regressions show R values of 98.8 or better' (Data 3, real urine)
+   Pearson r between columns B and C: smallest 0.9569 (L-leucine H8 (d)), median 0.9951; 22 of 89 sheets are below 0.988 (the sentence may refer to a different regression)
+
+9. Where the recipes sit in the stream (offsets are 0-based positions of MATLAB's rand sequence)
+   MOESM4: 338 windows from offset 0 to 7439; 338 of them start at a multiple of 40 (the number of samples)
+   MOESM5: 66 windows from offset 0 to 2639; 66 of them start at a multiple of 120 (the number of samples)
+   MOESM6: 15 windows from offset 910 to 13302
+
+10. Data 2 columns with a partial recipe (unexplained_blocks.csv): residual after the first two windows
+   guanidoacetate H4 (s) column D: windows [4160, 4320], largest residual 4.9e-05 ppm
+   guanidoacetate H4 (s) column E: windows [4160, 4360], largest residual 4.8e-05 ppm
+   myoinositol H4,6 (dd) column C: windows [5200, 5400], largest residual 4.9e-05 ppm
+   myoinositol H4,6 (dd) column E: windows [5200, 5360], largest residual 4.9e-05 ppm
+   trimethylamine-N-oxide H1,3,4 s column E: windows [6080, 6200], largest residual 9.1e-05 ppm
+   taurine H6 (t) column D: windows [6400, 6560], largest residual 5.1e-05 ppm
+   taurine H6 (t) column E: windows [6400, 6600], largest residual 5.2e-05 ppm

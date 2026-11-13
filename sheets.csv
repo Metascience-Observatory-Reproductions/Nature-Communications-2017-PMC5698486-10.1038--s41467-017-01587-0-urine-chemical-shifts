@@ -1,0 +1,229 @@
+sheet_id,file,sheet,header_B,header_C,header_D,header_E
+0,MOESM4,acetate H4 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+1,MOESM4,L-alanine H6 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+2,MOESM4,3-aminoisobutyrate H7 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+3,MOESM4,L-asparagine H6a (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+4,MOESM4,L-asparagine H6b (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+5,MOESM4,L-aspartate H6 (dd),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+6,MOESM4,"betaine H5,7,8 (s)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+7,MOESM4,betaine H3 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+8,MOESM4,trans-aconitate H5 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+9,MOESM4,creatine H4 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+10,MOESM4,creatine H6 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+11,MOESM4,"dimethyl sulfone H4,5 (s)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+12,MOESM4,"dimethylamine H2,3 (s)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+13,MOESM4,erythritol part of H5 (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+14,MOESM4,ethanolamine H2 (t),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+15,MOESM4,formate H2 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+16,MOESM4,D-glucose H11 (dd),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+17,MOESM4,D-glucose part of H4 (t),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+18,MOESM4,L-glutamine H7a (m) ,Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+19,MOESM4,L-glutamine H7b (m) ,Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+20,MOESM4,L-glutamate H6b (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+21,MOESM4,L-glutamate H6a (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+22,MOESM4,"glycerol H3,5a (m)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+23,MOESM4,"glycerol H3,5b (m)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+24,MOESM4,glycolate H2 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+25,MOESM4,guanidoacetate H4 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+26,MOESM4,hippurate H10 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+27,MOESM4,"hippurate H3,5 (m)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+28,MOESM4,"hippurate H6,2 (m)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+29,MOESM4,L-lysine H8 (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+30,MOESM4,methanol H2 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+31,MOESM4,myoinositol H2 (t),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+32,MOESM4,"myoinositol H4,6 (dd)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+33,MOESM4,"myoinositol H1,3 (t)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+34,MOESM4,propylene glycol H5 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+35,MOESM4,"succinate H4,5 (s)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+36,MOESM4,"trimethylamine-N-oxide H1,3,4 s",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+37,MOESM4,taurine H5 (t),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+38,MOESM4,taurine H6 (t),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+39,MOESM4,trigonelline H9 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+40,MOESM4,trigonelline H1 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+41,MOESM4,L-serine H3 (dd),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+42,MOESM4,"tartrate H4,6 (s)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+43,MOESM4,L-threonine H6 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+44,MOESM4,L-threonine H4 (m),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+45,MOESM4,L-histidine H5 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+46,MOESM4,allantoin H4 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+47,MOESM4,"cystine H4,7 (dd)",Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+48,MOESM4,lactate H3 (d),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+49,MOESM4,3-methylhistidineH5 (s),Observed chemical shift value (δobs) (ppm),Predicted chemical shift value (δpred) (ppm) | Directly from the concentration-pH values,"Predicted chemical shift value (δpred) (ppm) | Directly from the ""navigator"" signals","Predicted chemical shift value (δpred) (ppm) | Indirectly from the ""navigator"" signals"
+50,MOESM5,acetate H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+51,MOESM5,L-alanine H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+52,MOESM5,3-aminoisobutyrate H7 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+53,MOESM5,L-asparagine H6a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+54,MOESM5,L-asparagine H6b (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+55,MOESM5,L-aspartate H6 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+56,MOESM5,"betaine H5,7,8 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+57,MOESM5,betaine H3 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+58,MOESM5,trans-aconitate H8 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+59,MOESM5,creatine H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+60,MOESM5,creatine H6 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+61,MOESM5,"dimethyl sulfone H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+62,MOESM5,"dimethylamine H2,3 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+63,MOESM5,erythritol part of H5 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+64,MOESM5,ethanolamine H2 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+65,MOESM5,formate H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+66,MOESM5,D-glucose H11 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+67,MOESM5,D-glucose part of H4 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+68,MOESM5,L-glutamine H7a (m) ,Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+69,MOESM5,L-glutamine H7b (m) ,Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+70,MOESM5,L-glutamate H6a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+71,MOESM5,L-glutamate H6b (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+72,MOESM5,"glycerol H3,5a (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+73,MOESM5,"glycerol H3,5b (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+74,MOESM5,glycolate H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+75,MOESM5,guanidoacetate H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+76,MOESM5,hippurate H10 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+77,MOESM5,"hippurate H3,5 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+78,MOESM5,"hippurate H6,2 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+79,MOESM5,L-lysine H8 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+80,MOESM5,methanol H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+81,MOESM5,myoinositol H2 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+82,MOESM5,"myoinositol H4,6 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+83,MOESM5,"myoinositol H1,3 (t)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+84,MOESM5,propylene glycol H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+85,MOESM5,3-hydroxybutyrate H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+86,MOESM5,3-hydroxybutyrate H4a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+87,MOESM5,"acetone H3,4 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+88,MOESM5,"N,N-dimethylglycine H6,7 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+89,MOESM5,"N,N-dimethylglycine H4 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+90,MOESM5,ethanol H3 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+91,MOESM5,"fumarate H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+92,MOESM5,sarcosine H6 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+93,MOESM5,sarcosine H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+94,MOESM5,"4-hydroxyphenylacetate H2,6 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+95,MOESM5,"4-hydroxyphenylacetate H3,5 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+96,MOESM5,"benzoate H3,5 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+97,MOESM5,L-isoleucine H8 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+98,MOESM5,L-isoleucine H9 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+99,MOESM5,L-tryptophan H7 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+100,MOESM5,L-valine H8 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+101,MOESM5,L-valine H7 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+102,MOESM5,methylmalonate H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+103,MOESM5,1-methylnicotinamide H9 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+104,MOESM5,1-methylnicotinamide H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+105,MOESM5,1-methylnicotinamide H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+106,MOESM5,1-methylnicotinamide H1 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+107,MOESM5,L-leucine H8 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+108,MOESM5,L-leucine H9 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+109,MOESM5,orotate H5 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+110,MOESM5,"succinate H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+111,MOESM5,"trimethylamine-N-oxide H1,3,4 s",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+112,MOESM5,taurine H5 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+113,MOESM5,taurine H6 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+114,MOESM5,trigonelline H9 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+115,MOESM5,trigonelline H1 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+116,MOESM5,L-serine H3 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+117,MOESM5,"tartrate H4,6 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+118,MOESM5,L-threonine H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+119,MOESM5,L-threonine H4 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+120,MOESM5,L-histidine H5 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+121,MOESM5,"imidazole H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+122,MOESM5,indoleacetate H7 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+123,MOESM5,indoleacetate H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+124,MOESM5,"1,3-dimethylurea (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+125,MOESM5,allantoin H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+126,MOESM5,uridine H4 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+127,MOESM5,uridine H11 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+128,MOESM5,uridine H10 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+129,MOESM5,uridine H2 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+130,MOESM5,pyroglutamate H5 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+131,MOESM5,"cystine H4,7 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+132,MOESM5,lactate H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+133,MOESM5,xanthine H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+134,MOESM5,"trimethylamine H2,3,4 (s) ",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+135,MOESM5,propionate H5 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+136,MOESM5,propionate H4 (q),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+137,MOESM5,histamine H7 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+138,MOESM5,3-methylhistidineH5 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+139,MOESM6,acetate H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+140,MOESM6,L-alanine H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+141,MOESM6,3-aminoisobutyrate H7 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+142,MOESM6,L-asparagine H6a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+143,MOESM6,L-asparagine H6b (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+144,MOESM6,L-aspartate H6 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+145,MOESM6,"betaine H5,7,8 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+146,MOESM6,betaine H3 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+147,MOESM6,trans-aconitate H8 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+148,MOESM6,creatine H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+149,MOESM6,creatine H6 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+150,MOESM6,"dimethyl sulfone H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+151,MOESM6,"dimethylamine H2,3 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+152,MOESM6,erythritol part of H5 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+153,MOESM6,ethanolamine H2 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+154,MOESM6,formate H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+155,MOESM6,D-glucose H11 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+156,MOESM6,D-glucose part of H4 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+157,MOESM6,L-glutamine H7a (m) ,Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+158,MOESM6,L-glutamine H7b (m) ,Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+159,MOESM6,L-glutamate H6a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+160,MOESM6,L-glutamate H6b (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+161,MOESM6,"glycerol H3,5a (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+162,MOESM6,"glycerol H3,5b (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+163,MOESM6,glycolate H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+164,MOESM6,guanidoacetate H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+165,MOESM6,hippurate H10 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+166,MOESM6,"hippurate H3,5 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+167,MOESM6,"hippurate H6,2 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+168,MOESM6,L-lysine H8 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+169,MOESM6,methanol H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+170,MOESM6,myoinositol H2 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+171,MOESM6,"myoinositol H4,6 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+172,MOESM6,"myoinositol H1,3 (t)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+173,MOESM6,propylene glycol H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+174,MOESM6,3-hydroxybutyrate H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+175,MOESM6,3-hydroxybutyrate H4a (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+176,MOESM6,"acetone H3,4 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+177,MOESM6,"N,N-dimethylglycine H6,7 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+178,MOESM6,"N,N-dimethylglycine H4 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+179,MOESM6,ethanol H3 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+180,MOESM6,"fumarate H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+181,MOESM6,sarcosine H6 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+182,MOESM6,sarcosine H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+183,MOESM6,"4-hydroxyphenylacetate H2,6 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+184,MOESM6,"4-hydroxyphenylacetate H3,5 (m)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+185,MOESM6,"benzoate H3,5 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+186,MOESM6,L-isoleucine H8 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+187,MOESM6,L-isoleucine H9 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+188,MOESM6,L-tryptophan H7 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+189,MOESM6,L-valine H8 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+190,MOESM6,L-valine H7 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+191,MOESM6,methylmalonate H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+192,MOESM6,1-methylnicotinamide H9 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+193,MOESM6,1-methylnicotinamide H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+194,MOESM6,1-methylnicotinamide H5 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+195,MOESM6,1-methylnicotinamide H1 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+196,MOESM6,L-leucine H8 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+197,MOESM6,L-leucine H9 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+198,MOESM6,orotate H5 (s),Predicted chemical shift value (δpred) (ppm) | -,Observed chemical shift value (δobs) (ppm) | -,,
+199,MOESM6,"succinate H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+200,MOESM6,"trimethylamine-N-oxide H1,3,4 s",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+201,MOESM6,taurine H5 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+202,MOESM6,taurine H6 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+203,MOESM6,trigonelline H9 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+204,MOESM6,trigonelline H1 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+205,MOESM6,L-serine H3 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+206,MOESM6,"tartrate H4,6 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+207,MOESM6,L-threonine H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+208,MOESM6,L-threonine H4 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+209,MOESM6,L-histidine H5 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+210,MOESM6,"imidazole H4,5 (s)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+211,MOESM6,indoleacetate H7 (m),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+212,MOESM6,indoleacetate H6 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+213,MOESM6,"1,3-dimethylurea (s)",Predicted chemical shift value (δpred) (ppm) | -,Observed chemical shift value (δobs) (ppm) | -,,
+214,MOESM6,allantoin H4 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+215,MOESM6,uridine H4 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+216,MOESM6,uridine H11 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+217,MOESM6,uridine H10 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+218,MOESM6,uridine H2 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+219,MOESM6,pyroglutamate H5 (dd),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+220,MOESM6,"cystine H4,7 (dd)",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+221,MOESM6,lactate H3 (d),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+222,MOESM6,xanthine H2 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+223,MOESM6,"trimethylamine H2,3,4 (s) ",Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+224,MOESM6,propionate H5 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+225,MOESM6,propionate H4 (q),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+226,MOESM6,histamine H7 (t),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
+227,MOESM6,3-methylhistidineH5 (s),Predicted chemical shift value (δpred) (ppm),Observed chemical shift value (δobs) (ppm),,
