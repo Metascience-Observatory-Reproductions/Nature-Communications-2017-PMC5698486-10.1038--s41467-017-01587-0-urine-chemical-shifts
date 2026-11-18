@@ -11,6 +11,10 @@
 
 Takis P. G., Schäfer H., Spraul M., Luchinat C. "Deconvoluting interrelationships between concentrations and chemical shifts in urine provides a powerful analysis tool". *Nature Communications* 2017; 8: 1662. DOI: [10.1038/s41467-017-01587-0](https://doi.org/10.1038/s41467-017-01587-0). Europe PMC: [PMC5698486](https://europepmc.org/article/PMC/PMC5698486).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper builds a predictor of urine NMR chemical shifts (δ) from metabolite concentrations, pH and temperature. Three supplementary workbooks hold, per spin system, one sheet with "observed" (δobs) and "predicted" (δpred) shifts:
@@ -254,7 +258,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was partly supported by the European Commission funded H2020 projects, PhenoMeNal (654241) and PROPAG-AGEING (634821)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
