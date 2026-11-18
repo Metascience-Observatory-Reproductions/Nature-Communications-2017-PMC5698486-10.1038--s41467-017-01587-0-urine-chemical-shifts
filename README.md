@@ -26,16 +26,24 @@ The paper builds a predictor of urine NMR chemical shifts (δ) from metabolite c
 
 ## Finding
 
-In MATLAB (the paper: "The predictor was developed in Matlab"):
+In MATLAB (the paper: "The predictor was developed in Matlab"). `generate.m` is the complete program, one line per block of cells (all 239 block columns, 16,218 cells); its first lines:
 
 ```matlab
-rng('default');                           % Mersenne Twister, seed 5489
+% Regenerates the chemical-shift tables of PMC5698486 (Takis et al., Nat Commun 2017; 8: 1662)
+% from MATLAB's default random stream: one seed, one draw of 13303 numbers, then one line per
+% published block of cells. Each line gives the file, sheet, Excel column, first Excel row and
+% the generated values: a constant plus coefficient times a window of u, one term per window
+% (windows of u are 1-based, so the first 40 draws are u(1:40)).
+rng('default');                      % Mersenne Twister, seed 5489
 u = rand(13303, 1);
-% Supplementary Data 2, sheet "acetate H4 (s)", samples 1-40 = rows 3-42
-obs   = 1.923   + 0.007*u(1:40);          % B  Observed chemical shift value (δobs) (ppm)
-predC = obs - 0.0002  + 0.0004*u(41:80);  % C  ... Directly from the concentration-pH values
-predD = obs - 0.00015 + 0.0003*u(81:120); % D  ... Directly from the "navigator" signals
-predE = obs - 0.0002  + 0.0004*u(121:160);% E  ... Indirectly from the "navigator" signals
+G = cell(0, 5);                      % file, sheet, column, first row, values
+
+% Supplementary Data 2, sheet "acetate H4 (s)"
+G(end+1,:) = {'MOESM4', 'acetate H4 (s)', 'B', 3, 1.923 + 0.007*u(1:40)};  % observed (δobs), rows 3-42
+G(end+1,:) = {'MOESM4', 'acetate H4 (s)', 'C', 3, 1.9228 + 0.007*u(1:40) + 0.0004*u(41:80)};  % predicted from the concentration-pH values, rows 3-42
+G(end+1,:) = {'MOESM4', 'acetate H4 (s)', 'D', 3, 1.92285 + 0.007*u(1:40) + 0.0003*u(81:120)};  % predicted from the "navigator" signals, rows 3-42
+G(end+1,:) = {'MOESM4', 'acetate H4 (s)', 'E', 3, 1.9228 + 0.007*u(1:40) + 0.0004*u(121:160)};  % predicted indirectly from the "navigator" signals, rows 3-42
+% first 14 of 325 lines; the full program is generate.m
 ```
 
 - **Data 2:** 189 block columns in 49 of 50 sheets follow this pattern. Every window starts at a multiple of 40 (the number of samples); `summary_by_block.csv` lists all 239 recipes. Ranges are narrow (acetate: 1.923 to 1.930 ppm); error widths are 0.0001 to 0.0016 ppm.
@@ -237,6 +245,7 @@ cover the rest of the reproduction.
 | file | contents |
 |---|---|
 | `replay.py` | regenerates the cells with NumPy, writes `compare.csv` and `summary_by_block.csv`, exits non-zero on any mismatch |
+| `generate.m` | the complete generating program in MATLAB: one seed, one `rand(13303, 1)`, one line per block column (runs in MATLAB; in Octave replace the `rng('default')` line by the `rand('state', ...)` line of `replay.m`) |
 | `replay.m`, `mt19937_seed5489_state.txt` | the same in MATLAB / GNU Octave (the state file is for Octave) |
 | `checks.py`, `checks_output.txt` | consistency checks without a generator, and their output |
 | `recipes.csv` | the recipes: one row per reproduced block column |
